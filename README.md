@@ -41,11 +41,6 @@ Two MySQL-specific details are worth calling out because they break naive implem
 - A pivot table of customers, total revenue and average customer value by RFM tier, with share of total for each measure.
 - A bar chart of revenue by segment for the README screenshot.
 
-## Screenshots
-
-| Cohort retention heatmap | RFM revenue by segment |
-| --- | --- |
-| ![Cohort retention heatmap](docs/cohort_heatmap.png) | ![RFM segments](docs/rfm_segments.png) |
 
 ## Key findings
 
