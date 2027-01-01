@@ -1,0 +1,8 @@
+# Raw data is downloaded, not committed
+data/raw/*.csv
+data/raw/*.xlsx
+!data/raw/.gitkeep
+
+# Excel lock files
+~$*.xlsx
+.DS_Store
